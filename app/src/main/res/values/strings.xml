@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YT to SmartTube</string>
+    <string name="media_service_label">YT to SmartTube Media Monitor</string>
+    <string name="accessibility_service_label">YT to SmartTube Remote Shortcut</string>
+    <string name="accessibility_service_description">Detects when YouTube TV is open and listens for your chosen TV remote shortcut to open the playing video in SmartTube without ads.</string>
+</resources>
